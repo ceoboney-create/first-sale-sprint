@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Link-to-Sprint | First Sale Sprint</title>
+<meta name="description" content="Turn a public product or offer page into a grounded, seven-day organic traffic sprint.">
+<style>
+:root{color-scheme:dark;--bg:#090d12;--panel:#111923;--line:#243242;--muted:#9aabba;--text:#eef5f8;--lime:#b7f34a;--cyan:#67d9e8;--orange:#ffb454}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 12% 0%,#142b2d 0,transparent 38%),radial-gradient(ellipse at 95% 10%,#19243a 0,transparent 35%),var(--bg);color:var(--text);font:15px/1.55 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}
+.wrap{max-width:1050px;margin:auto;padding:28px 20px 70px}.top{display:flex;justify-content:space-between;align-items:center;gap:16px;border-bottom:1px solid var(--line);padding:4px 0 20px}.brand{font-weight:900;letter-spacing:.12em;font-size:13px}.brand span{color:var(--lime)}.tag{font:11px ui-monospace,monospace;color:var(--cyan);border:1px solid #2c5960;border-radius:99px;padding:6px 10px}
+.hero{padding:48px 0 26px;max-width:780px}.eyebrow{color:var(--lime);font:700 11px ui-monospace,monospace;letter-spacing:.18em;text-transform:uppercase}.hero h1{font-size:clamp(38px,7vw,68px);line-height:.99;letter-spacing:-.055em;margin:14px 0}.hero h1 em{font-style:normal;color:var(--lime)}.hero p{color:var(--muted);font-size:17px;max-width:650px}
+.card{background:linear-gradient(145deg,#131e29,#0f1720);border:1px solid var(--line);border-radius:18px;padding:24px;margin:18px 0;box-shadow:0 18px 60px #0003}.label{display:block;font:700 11px ui-monospace,monospace;color:#b6c5d0;text-transform:uppercase;letter-spacing:.12em;margin:0 0 8px}input,select{width:100%;background:#080e14;border:1px solid #304252;color:var(--text);border-radius:10px;padding:14px 15px;font:inherit;outline:none}input:focus,select:focus{border-color:var(--lime);box-shadow:0 0 0 3px #b7f34a18}.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:16px}.btn{border:0;border-radius:10px;padding:13px 18px;font-weight:850;cursor:pointer;background:var(--lime);color:#111a0a}.btn.secondary{background:#1b2a37;color:var(--text);border:1px solid #385064}.btn:disabled{opacity:.55;cursor:wait}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.hint,.small{font-size:12px;color:var(--muted)}.hint{margin-top:12px}.status{margin-top:14px;color:var(--cyan);font-size:13px;min-height:22px}.error{color:#ff9b91}.hidden{display:none!important}
+.result-head{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;flex-wrap:wrap}.result-head h2{margin:0;font-size:27px;letter-spacing:-.03em}.pill{font:11px ui-monospace,monospace;border:1px solid #3b5961;color:var(--cyan);border-radius:99px;padding:5px 9px}.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0}.fact{padding:12px;background:#0a121a;border:1px solid var(--line);border-radius:10px;min-width:0}.fact b{display:block;font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:.1em}.fact span{display:block;margin-top:4px;overflow-wrap:anywhere;font-weight:650}.summary{white-space:pre-wrap;color:#c4d1d9;background:#0a121a;border:1px solid var(--line);padding:14px;border-radius:10px;max-height:240px;overflow:auto;font-size:13px}
+.day{border:1px solid var(--line);background:#101923;border-radius:14px;padding:18px;margin:12px 0}.daytop{display:flex;gap:12px;align-items:center}.num{width:34px;height:34px;display:grid;place-items:center;border-radius:9px;background:#263a27;color:var(--lime);font-weight:900}.day h3{margin:0;font-size:18px}.day .objective{color:var(--muted);margin:8px 0 12px}.task{display:flex;gap:10px;padding:10px 0;border-top:1px solid #22303d}.task input{width:17px;height:17px;margin-top:4px;accent-color:var(--lime);flex:0 0 auto}.task strong{display:block;font-size:14px}.task small{display:block;color:var(--muted);font-size:12px;margin-top:2px}.meta{color:var(--cyan);font:10px ui-monospace,monospace;text-transform:uppercase;margin-top:5px}
+.notice{border-left:3px solid var(--orange);padding:10px 13px;background:#211a10;color:#e7d1af;border-radius:0 8px 8px 0;font-size:12px;margin-top:14px}
+footer{border-top:1px solid var(--line);margin-top:40px;padding-top:18px;color:var(--muted);font-size:12px}
+@media(max-width:650px){.wrap{padding:18px 14px 50px}.grid,.facts{grid-template-columns:1fr}.card{padding:17px}.hero{padding-top:34px}.top{align-items:flex-start}}
+</style>
+</head>
+<body><main class="wrap">
+<header class="top"><div class="brand">FIRST SALE <span>SPRINT</span></div><div class="tag">LINK-READING V2 · BETA</div></header>
+<section class="hero"><div class="eyebrow">Signal → Bridge → Anchor → Checkout</div><h1>One link.<br><em>Seven days.</em><br>A real plan.</h1><p>Drop a public offer page. The tool reads the page, pulls out what it can prove, and builds a practical organic sprint around the actual offer—not a copy-paste checklist.</p></section>
+<section class="card">
+<label class="label" for="url">Public product / offer URL</label><input id="url" type="url" placeholder="https://your-product-page.com" autocomplete="url">
+<div class="grid"><div><label class="label" for="audience">Audience (optional)</label><input id="audience" placeholder="Leave blank to infer from page"></div><div><label class="label" for="channels">Channels you actually use (optional)</label><input id="channels" placeholder="e.g. Pinterest, TikTok, Reddit"></div></div>
+<div class="actions"><button class="btn" id="readBtn">↗ Read page & build sprint</button><button class="btn secondary" id="sampleBtn" type="button">Load sample</button></div>
+<div class="hint">The public URL is sent to Jina Reader to extract page text. Do not submit private, account-only, or password-protected pages. Page reading may fail on blocked sites.</div><div class="status" id="status" role="status" aria-live="polite"></div>
+</section>
+<section id="output" class="hidden">
+<section class="card"><div class="result-head"><div><div class="eyebrow">Page evidence</div><h2 id="productTitle">Your offer</h2></div><div class="pill" id="categoryPill">Detected offer</div></div>
+<div class="facts"><div class="fact"><b>Price found</b><span id="priceFact">Not found</span></div><div class="fact"><b>Audience</b><span id="audienceFact">Not clear</span></div><div class="fact"><b>Destination</b><span id="destinationFact">Page URL</span></div></div>
+<div class="label">What the page actually says</div><div class="summary" id="summary"></div>
+<div class="notice" id="caveat">Only page-visible facts are used. Missing capabilities, testimonials, audiences, email lists, analytics, and tracking are not assumed.</div>
+<div class="actions"><button class="btn" id="copyBrief">Copy AI planning brief</button><button class="btn secondary" id="copyPlan">Copy 7-day plan</button></div>
+<p class="small">For a deeper model-written strategy, paste the copied AI planning brief into TRU or Gemini. This static GitHub Pages app does not store an AI API key or call a paid model.</p></section>
+<div class="eyebrow">Your seven-day execution plan</div><div id="days"></div>
+</section>
+<footer>First Sale Sprint · Organic-first planning · No guaranteed sales or income claims. This tool creates an execution plan, not a promise of results.</footer>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+let pageData=null, planData=[];
+const safeUrl=value=>{try{const u=new URL(value);if(!['http:','https:'].includes(u.protocol))return null;const h=u.hostname.toLowerCase();if(h==='localhost'||h.endsWith('.localhost')||h==='127.0.0.1'||h==='0.0.0.0'||h==='::1'||/^10\./.test(h)||/^192\.168\./.test(h)||/^172\.(1[6-9]|2\d|3[01])\./.test(h))return null;return u.href}catch{return null}};
+function clean(s,max=1200){return (s||'').replace(/\u0000/g,'').replace(/[ \t]+/g,' ').replace(/\n{3,}/g,'\n\n').trim().slice(0,max)}
+function infer(text,title,url){
+ const t=text.toLowerCase(),all=title+' '+t.slice(0,9000);
+ let category='Digital product';
+ if(/course|curriculum|lesson|cohort|training|workshop/.test(all))category='Course / education';
+ else if(/software|saas|app |platform|dashboard|subscription/.test(all))category='Software / SaaS';
+ else if(/consult|coaching|agency|done.for.you|book a call/.test(all))category='Service';
+ else if(/affiliate|commission|referral/.test(all))category='Affiliate offer';
+ else if(/shipping|add to cart|in stock|material|dimensions/.test(all))category='Physical product';
+ const prices=[...text.matchAll(/(?:US\$|USD\s?|\$)\s?\d{1,4}(?:,\d{3})*(?:\.\d{2})?|\d{1,4}(?:\.\d{2})?\s?(?:USD|dollars)/gi)].map(m=>m[0]);
+ const unique=[...new Set(prices)].slice(0,3);
+ const audienceHints=[];
+ for(const phrase of ['for beginners','for creators','for small businesses','for entrepreneurs','for freelancers','for students','for new clippers','for marketers','for parents','for teams'])if(t.includes(phrase))audienceHints.push(phrase.replace(/^for /,''));
+ const desc=(text.match(/(?:description|meta description)\s*:?\s*([^\n]+)/i)||[])[1]||'';
+ const links=[...text.matchAll(/\[([^\]]{2,70})\]\((https?:\/\/[^)]+)\)/g)].map(m=>({label:clean(m[1],70),url:m[2]})).filter(x=>!x.url.includes('jina.ai')).slice(0,12);
+ const proof=/testimonial|review|results|case study|customers served|trusted by/.test(t);
+ return {title:clean(title,120)||new URL(url).hostname,category,price:unique.join(' · ')||'Not found on page',audience:audienceHints[0]||'Not clearly stated',audienceHints,description:clean(desc||text.slice(0,650),650),proof,links,host:new URL(url).hostname};
+}
+function tasksFor(d,extraChannels){
+ const name=d.title,cat=d.category,price=d.price,desc=d.description;
+ const channel=extraChannels||'the one channel you can consistently use';
+ const proofTask=d.proof?'Select the strongest visible proof or testimonial and turn it into a short proof-led post.':'Create a transparent demonstration, sample, preview, or process breakdown; do not invent testimonials or results.';
+ const list=[
+ {title:'Lock the offer and the destination',objective:'Make the offer understandable and give every visitor one clear next step.',tasks:[['Audit the page against the visible offer, price and CTA','Record exactly what is included, who it serves, the visible price and the action a buyer should take. Flag anything unclear.'],['Tighten the first-screen message','Write one plain-language headline: audience + problem + outcome. Keep every claim supported by the page.'],['Test the buyer path','Open the page on mobile and desktop; test the CTA and checkout up to (but not including) payment. Note friction.'],['Choose one primary traffic channel','Use a channel you already have access to. Do not create accounts or buy placements just to complete this task.']]},
+ {title:'Build the message and reusable assets',objective:'Turn the page evidence into a small kit you can publish all week.',tasks:[['Write three hooks from the page','Create one problem-led, one outcome-led and one feature-led hook. Avoid guarantees not shown on the page.'],['Create a short offer explainer','Explain who it is for, what is included, price if visible, and the next step in 3–5 sentences.'],['Prepare one proof or demonstration asset',proofTask],['Make a simple FAQ from real page details','Answer price, what is included, who it is for, delivery/access and next step. Mark unanswered questions as unknown.']]},
+ {title:'Publish the anchor',objective:'Create one durable post or page that explains the offer clearly.',tasks:[['Publish one anchor explanation','Use the strongest hook, offer explainer, real details and one CTA. Choose your existing blog, site or social format.'],['Add the offer link where relevant','Update only profiles or storefronts you control and can edit. Check the destination opens.'],['Create one search-friendly visual or snippet','Make a pin, carousel, image or short clip using the offer name and the problem it solves.'],['Record a baseline','Write down current clicks, views or inquiries if available. If no analytics exist, record the date and channel manually.']]},
+ {title:'Seed useful content',objective:'Distribute value before asking for a sale.',tasks:[['Publish one short-form piece','Answer one specific question the target buyer has. Mention the offer naturally only where relevant.'],['Publish one text-based insight','Share a useful tip or checklist derived from the page—not a copied sales pitch.'],['Repurpose the anchor','Turn one section into a short post, carousel slide or video beat.'],['Engage in relevant conversations','Answer up to five genuine questions where the audience already gathers. Follow each community’s self-promotion rules.']]},
+ {title:'Activate the community',objective:'Find real buyer questions and respond without spam.',tasks:[['Identify two relevant communities or conversations','Use communities you already belong to or public discussions. Read their rules before posting.'],['Answer three relevant questions','Give complete answers first. Link only when the rules and context clearly allow it.'],['Invite questions about the offer','Use a simple prompt that helps reveal objections or missing information.'],['Reply to real comments and messages','Respond only to messages actually received; do not assume an email list or follower base exists.']]},
+ {title:'Improve conversion',objective:'Use real feedback to remove friction and sharpen the message.',tasks:[['Review the evidence collected','Compare available clicks, replies, saves, inquiries or sales. If none are available, note that measurement is not set up.'],['Address the biggest objection','Update the FAQ or explainer using questions people actually asked. Do not fabricate social proof.'],['Test one headline or CTA variation','Change one element only and compare the response where measurable.'],['Check the buyer path again','Verify the offer page, CTA and checkout path still work. Do not make a purchase.']]},
+ {title:'Close the loop and plan week two',objective:'Keep what worked, drop what did not, and set a realistic next cycle.',tasks:[['Summarize the seven-day results','Record posts published, channels used, clicks or inquiries if available, sales if confirmed, and lessons.'],['Pick the strongest channel based on evidence','Choose the channel with the clearest useful response—not a guess. If data is too thin, keep testing.'],['Build a simple week-two calendar','Plan three useful posts and one anchor update around the questions that surfaced.'],['List the next bottleneck','Choose one: offer clarity, proof, page friction, reach or measurement. Define the next small fix.']]}
+ ];
+ return list.map((day,i)=>({...day,day:i+1,tasks:day.tasks.map(([title,detail])=>({title,detail}))}));
+}
+function render(d,plan){
+ $('output').classList.remove('hidden');$('productTitle').textContent=d.title;$('categoryPill').textContent=d.category;
+ $('priceFact').textContent=d.price;$('audienceFact').textContent=$('audience').value.trim()||d.audience;$('destinationFact').textContent=d.host;
+ $('summary').textContent=d.description||'The page reader returned no description text.';
+ $('caveat').textContent=(d.proof?'Page appears to contain proof/review language; verify the exact claims before reusing them. ':'No clear proof/testimonial signal was detected. Use a demonstration or sample instead. ')+'Tasks are organic-first and do not assume an email list, tracking setup, follower count, budget or analytics access.';
+ $('days').innerHTML='';
+ plan.forEach(day=>{
+ const el=document.createElement('article');el.className='day';
+ const top=document.createElement('div');top.className='daytop';
+ const num=document.createElement('div');num.className='num';num.textContent=String(day.day).padStart(2,'0');
+ const title=document.createElement('h3');title.textContent=day.title;top.append(num,title);el.append(top);
+ const obj=document.createElement('p');obj.className='objective';obj.textContent=day.objective;el.append(obj);
+ day.tasks.forEach(task=>{const row=document.createElement('label');row.className='task';const cb=document.createElement('input');cb.type='checkbox';const body=document.createElement('span');const strong=document.createElement('strong');strong.textContent=task.title;const small=document.createElement('small');small.textContent=task.detail;body.append(strong,small);row.append(cb,body);el.append(row)});
+ $('days').append(el);
+ });
+}
+function makeBrief(){return `You are the strategy engine for First Sale Sprint. Build a genuinely tailored seven-day organic launch/traffic plan using only the evidence below. Do not invent facts, assets, audience size, testimonials, email lists, tracking, analytics, budget, platform accounts or capabilities. Mark unknowns and give a no-cost alternative. Organic-only by default: no ads, sponsored slots or budget increases unless the user explicitly opts in. Every day needs an objective, 3–4 concrete tasks, a deliverable and a completion check. Fit the plan to the actual product, buyer and available page details. Do not guarantee sales.\n\nPAGE URL: ${pageData.url}\nPAGE TITLE: ${pageData.title}\nCATEGORY INFERRED: ${pageData.category}\nPRICE FOUND: ${pageData.price}\nAUDIENCE SIGNAL: ${$('audience').value.trim()||pageData.audience}\nUSER CHANNELS: ${$('channels').value.trim()||'Not provided; suggest only low-friction options, do not assume accounts.'}\nPAGE SUMMARY: ${pageData.description}\nVISIBLE LINK LABELS: ${pageData.links.map(x=>x.label+' — '+x.url).join('; ')||'None extracted'}\nPAGE TEXT EXCERPT: ${pageData.raw.slice(0,7000)}\n\nReturn a practical day-by-day plan. Separate facts from inferences and put missing prerequisites in a short "Need from owner" section.`;}
+function makePlanText(){return planData.map(d=>'DAY '+d.day+' — '+d.title+'\nObjective: '+d.objective+'\n'+d.tasks.map((t,i)=>(i+1)+'. '+t.title+' — '+t.detail).join('\n')).join('\n\n');}
+async function readPage(url){
+ const reader='https://r.jina.ai/'+url;
+ const res=await fetch(reader,{headers:{'Accept':'text/plain','X-Return-Format':'markdown'}});
+ if(!res.ok)throw new Error('Page reader returned '+res.status+'. The site may block extraction; try a public page or paste its description manually.');
+ const text=await res.text();if(!text||text.length<120)throw new Error('Not enough readable page content was returned. Try another public URL.');
+ return text.slice(0,18000);
+}
+$('readBtn').addEventListener('click',async()=>{
+ const url=safeUrl($('url').value.trim());if(!url){$('status').textContent='Enter a valid public http or https URL.';$('status').className='status error';return}
+ $('readBtn').disabled=true;$('status').className='status';$('status').textContent='Reading the page and extracting offer details…';
+ try{
+ const raw=await readPage(url);const title=(raw.match(/^Title:\s*(.+)$/mi)||raw.match(/^#\s+(.+)$/m)||[])[1]||new URL(url).hostname;
+ const d=infer(raw,title,url);d.url=url;d.raw=raw;pageData=d;planData=tasksFor(d,$('channels').value.trim());
+ render(d,planData);$('status').textContent='Page read. Sprint generated from extracted page evidence.';$('status').className='status';$('output').scrollIntoView({behavior:'smooth'});
+ }catch(e){$('status').textContent=e.message;$('status').className='status error'}
+ finally{$('readBtn').disabled=false}
+});
+$('copyBrief').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(makeBrief());$('status').textContent='AI planning brief copied. Paste it into TRU or Gemini for model-tailored strategy.'}catch{$('status').textContent='Clipboard unavailable in this browser.'}});
+$('copyPlan').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(makePlanText());$('status').textContent='Seven-day plan copied.'}catch{$('status').textContent='Clipboard unavailable in this browser.'}});
+$('sampleBtn').addEventListener('click',()=>{$('url').value='https://example.com';$('status').textContent='Sample mode is a placeholder URL. Replace it with your own public offer page.'});
+</script></body></html>
